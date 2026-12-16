@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F5F0E7">
+<title>MY MONEY – Family Finance Manager</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="app" aria-live="polite"></main>
+<nav id="nav" hidden aria-label="Main">
+  <button data-a="go" data-v="home">Home</button>
+  <button data-a="go" data-v="history">History</button>
+  <button class="fab" data-a="add" data-t="expense" aria-label="Add transaction"><span class="plus">+</span><span class="t">Add</span></button>
+  <button data-a="go" data-v="reports">Reports</button>
+  <button data-a="go" data-v="more">More</button>
+</nav>
+<div id="sheet" hidden></div>
+<div id="toast" hidden></div>
+<input type="file" id="restore" accept="application/json,.json" hidden>
+<noscript>MY MONEY needs JavaScript to run.</noscript>
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
